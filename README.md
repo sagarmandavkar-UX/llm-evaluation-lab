@@ -97,3 +97,7 @@ See [Methodology](docs/METHODOLOGY.md), [Data dictionary](docs/DATA_DICTIONARY.m
 ## License
 
 Released under the [MIT License](LICENSE).
+
+
+## Live evaluation (optional)
+The existing dashboard and committed outputs remain **simulated**. The separate live runner evaluates actual responses on 30 synthetic calculation, extraction and missing-evidence tasks using exact-match answer keys. Set the provider API key and run `python live_evaluation.py --provider anthropic --model YOUR_MODEL_ID --limit 30 --out live_results/claude.csv --live`. Repeat with `--provider openai` and an available model ID for a paired task comparison. Each call can incur charges. Output includes actual token usage, latency and errors; API failures count as incorrect. No live scores are included until the runner is executed. This is a narrow benchmark, not a general capability or human-rater evaluation. Run `python -m unittest test_live_evaluation -v` for offline tests.
